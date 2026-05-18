@@ -1,0 +1,29 @@
+# Windows / VS Code / MSVC files
+.vscode/
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.filters
+
+# Node / Frontend files
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Python / Virtual Environment
+.venv/
+.venv-1/
+__pycache__/
+*.pyc
+
+# C++ Build files
+backend/build/
+backend/out/
+backend/bin/
+
+# OS specific files
+.DS_Store
+Thumbs.db
